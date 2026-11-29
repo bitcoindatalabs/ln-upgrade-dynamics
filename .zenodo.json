@@ -1,0 +1,34 @@
+{
+  "title": "Code and Aggregate Data for: Who Patches the Lightning Network? Evidence from Release Lines in Gossip, 2023-2026",
+  "description": "Reproducible release-line inference pipeline, 814-day Lightning gossip panel manifest, upgrade dynamics, and security-advisory exposure measurements across 12 disclosures (arXiv:2610.30350).",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Kumar, Saurabh",
+      "affiliation": "Bitcoin Data Labs",
+      "orcid": "0009-0004-7944-3492"
+    }
+  ],
+  "keywords": [
+    "Bitcoin",
+    "Lightning Network",
+    "Software Supply Chain",
+    "Security Patching",
+    "Vulnerability Disclosure",
+    "Bitcoin Data Labs"
+  ],
+  "communities": [],
+  "related_identifiers": [
+    {
+      "identifier": "10.48550/arXiv.2610.30350",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2610.20952",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}
